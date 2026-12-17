@@ -1,1 +1,0 @@
-# IzabellaHarutyunyan_Workshop
